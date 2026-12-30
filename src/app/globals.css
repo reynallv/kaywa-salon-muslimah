@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-sand-bg: #fcf1f5;
+  --color-pearl: #fff9fb;
+  --color-deep: #1b2421;
+  --color-deep-soft: #505b57;
+  --color-night: #121816;
+
+  --font-serif: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  --kaywa-accent: #1f4e46;
+  --kaywa-accent-soft: rgba(31, 78, 70, 0.14);
+  --surface-card: #fffdf9;
+  --surface-elevated: #f8f4ee;
+  --surface-pill: rgba(255, 253, 249, 0.88);
+  --fg-main: #1b2421;
+  --fg-muted: #505b57;
+}
+
+html[data-theme="dark"] {
+  background-color: #101614;
+  --surface-card: #17201d;
+  --surface-elevated: #1f2b27;
+  --surface-pill: rgba(23, 32, 29, 0.88);
+  --fg-main: #f4f1ea;
+  --fg-muted: #aebcb7;
+}
+html[data-theme="dark"] body { background-color: #101614; color: #f4f1ea; }
+html[data-theme="dark"] .kaywa-stage-bg { background: radial-gradient(78% 88% at 36% 36%, #1b2622 0%, #101715 55%, #0c110f 100%); }
+html[data-theme="dark"] .bg-pearl, html[data-theme="dark"] .bg-pearl\/95, html[data-theme="dark"] .bg-pearl\/90, html[data-theme="dark"] .bg-pearl\/85, html[data-theme="dark"] .bg-pearl\/80 { background-color: #17201d !important; }
+html[data-theme="dark"] .bg-sand-bg { background-color: #101614 !important; }
+html[data-theme="dark"] .text-deep { color: #f4f1ea !important; }
+html[data-theme="dark"] .text-deep-soft { color: #aebcb7 !important; }
+html[data-theme="dark"] .kaywa-spec-dd { color: #f4f1ea; }
+html[data-theme="dark"] .kaywa-spec-dt { color: #9ab0a9; }
+
+html { box-sizing: border-box; overflow-x: clip; background-color: #f8f4ee; }
+body { margin: 0; color: #1b2421; font-family: var(--font-sans); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+.kaywa-stage-bg { background: radial-gradient(78% 88% at 36% 36%, #fffdf9 0%, #f8f4ee 55%, #eee7db 100%); transition: background 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.kaywa-accent-bg { background-color: var(--kaywa-accent); transition: background-color 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
+.kaywa-accent-text { color: var(--kaywa-accent); transition: color 0.45s cubic-bezier(0.22, 1, 0.36, 1); }
+.kaywa-eyebrow { font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--kaywa-accent); }
+.kaywa-spec-dt { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #5b6964; }
+.kaywa-spec-dd { margin-top: 5px; font-family: var(--font-serif); font-weight: 600; font-size: clamp(20px, 2vw, 32px); line-height: 1.05; color: #1b2421; }
+
+.kaywa-hs {
+  position: absolute; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px 0 10px;
+  border-radius: 99px; background: rgba(255, 253, 249, 0.95); color: #1b2421; font-weight: 600; font-size: 12px;
+  white-space: nowrap; box-shadow: 0 8px 24px rgba(27, 36, 33, 0.22); transform: translate(-50%, -50%);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s, color 0.25s;
+}
+.kaywa-hs:hover, .kaywa-hs[data-active="true"] { background: #1b2421; color: #fffdf9; transform: translate(-50%, -50%) scale(1.05); }
+
+h1, h2, h3 { font-family: "Bricolage Grotesque", system-ui, sans-serif; letter-spacing: -0.03em; }
+body { font-family: "DM Sans", system-ui, sans-serif; }
