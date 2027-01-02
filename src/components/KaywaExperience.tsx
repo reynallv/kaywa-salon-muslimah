@@ -64,6 +64,7 @@ export function KaywaExperience() {
 
   const handleSelectService = (nextId: KaywaServiceId) => {
     setServiceId(nextId);
+    window.dispatchEvent(new CustomEvent("lenis-scroll-to", { detail: 0 }));
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -485,7 +486,8 @@ export function KaywaExperience() {
               <button
                 key={s.id}
                 type="button"
-                onClick={() => { setServiceId(s.id); window.scrollTo({ top: 0, behavior: "smooth" }); }}
+                onClick={() => { setServiceId(s.id); window.dispatchEvent(new CustomEvent("lenis-scroll-to", { detail: 0 }));
+    window.scrollTo({ top: 0, behavior: "smooth" }); }}
                 className={`group flex flex-col overflow-hidden rounded-2xl border text-left transition-all cursor-pointer ${
                   s.id === service.id ? "border-deep bg-sand-bg" : "border-deep/12 bg-pearl hover:border-deep/45"
                 }`}
