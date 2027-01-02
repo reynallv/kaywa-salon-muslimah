@@ -38,7 +38,7 @@ export const KAYWA_SERVICES: KaywaService[] = [
     name: "Hijab Hair Care",
     tagline: "Fresh scalp. Zero hairfall worry.",
     summary:
-      "Perawatan rambut khusus muslimah berhijab — mengatasi kulit kepala lembap, ketombe, dan rambut rontok dengan hair spa dingin, scalp detox, dan haircut privat.",
+      "Perawatan rambut khusus muslimah berhijab, mengatasi kulit kepala lembap, ketombe, dan rambut rontok dengan hair spa dingin, scalp detox, dan haircut privat.",
     accent: "#C84B78",
     accentSoft: "rgba(200, 75, 120, 0.15)",
     image: "/images/kaywa-hair.jpg",
@@ -51,7 +51,7 @@ export const KAYWA_SERVICES: KaywaService[] = [
     ],
     sensoryHeadline: ["Ruang Tertutup.", "Terapis Wanita."],
     sensoryLine:
-      "Bebas melepas hijab dengan tenang di ruang privat khusus wanita — lengkap dengan mushola bersih di area salon.",
+      "Bebas melepas hijab dengan tenang di ruang privat khusus wanita, lengkap dengan mushola bersih di area salon.",
     highlights: [
       { label: "Anti-Lepek Scalp Detox", desc: "Membersihkan penumpukan sebum di kulit kepala yang tertutup hijab seharian." },
       { label: "100% Female Staff", desc: "Seluruh stylist dan terapis adalah wanita terlatih." },
@@ -112,7 +112,7 @@ export const KAYWA_SERVICES: KaywaService[] = [
     name: "Halal Facial",
     tagline: "Pure ingredients. Serene glow.",
     summary:
-      "Perawatan wajah lembut menggunakan rangkaian produk bersertifikat halal — membersihkan pori, menenangkan kemerahan, dan menjaga kelembapan kulit.",
+      "Perawatan wajah lembut menggunakan rangkaian produk bersertifikat halal, membersihkan pori, menenangkan kemerahan, dan menjaga kelembapan kulit.",
     accent: "#E0627F",
     accentSoft: "rgba(224, 98, 127, 0.15)",
     image: "/images/kaywa-facial.jpg",
@@ -149,7 +149,7 @@ export const KAYWA_SERVICES: KaywaService[] = [
     name: "Wudhu & Nail",
     tagline: "Clean cuticles. Wudhu-friendly.",
     summary:
-      "Perawatan manicure, pedicure, foot spa, dan henna kuku yang menembus air wudhu — tampil rapi dan terawat tanpa khawatir menghalangi ibadah.",
+      "Perawatan manicure, pedicure, foot spa, dan henna kuku yang menembus air wudhu, tampil rapi dan terawat tanpa khawatir menghalangi ibadah.",
     accent: "#9E3E68",
     accentSoft: "rgba(158, 62, 104, 0.15)",
     image: "/images/kaywa-nail.jpg",

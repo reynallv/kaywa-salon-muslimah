@@ -185,7 +185,7 @@ export function KaywaExperience() {
   const selectedOption = service.options.find((o) => o.id === selectedOptionId) ?? service.options[0];
 
   const whatsappBookingUrl = useMemo(() => {
-    const msg = `Assalamualaikum Kaywa Salon Muslimah, saya ingin booking ${service.name} — ${selectedOption.label} (${selectedOption.duration}). Jadwal: ${preferredDay}, ${preferredTime}.`;
+    const msg = `Assalamualaikum Kaywa Salon Muslimah, saya ingin booking ${service.name}, ${selectedOption.label} (${selectedOption.duration}). Jadwal: ${preferredDay}, ${preferredTime}.`;
     return `${KAYWA_INFO.whatsappHref}?text=${encodeURIComponent(msg)}`;
   }, [service.name, selectedOption, preferredDay, preferredTime]);
 
@@ -574,7 +574,7 @@ export function KaywaExperience() {
           <div className="lg:col-span-7">
             <div className="overflow-hidden rounded-3xl border border-pearl/25 bg-night">
               <iframe
-                title="Peta Lokasi Kaywa Salon Muslimah — Metland Cibitung, Cikarang Barat"
+                title="Peta Lokasi Kaywa Salon Muslimah, Metland Cibitung, Cikarang Barat"
                 src="https://maps.google.com/maps?q=Kaywa+Salon+Muslimah+Metland+Cibitung+Cikarang+Barat&t=&z=16&ie=UTF8&iwloc=&output=embed"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
